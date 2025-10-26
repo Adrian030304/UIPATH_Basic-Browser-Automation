@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Firefox New Tab",
+  "Type": "Screen",
+  "Id": "zu182x3S9UCjeNgQjawrYw",
+  "Reference": "Ay1sAlkL6kK9-2GdL1KJ-w/zu182x3S9UCjeNgQjawrYw",
+  "ParentRef": "Ay1sAlkL6kK9-2GdL1KJ-w/LQUbPPIJ0EyCYfr4pIHclg",
+  "Created": "2025-10-26T12:06:11.2657453Z",
+  "Updated": "2025-10-26T12:06:11.2657453Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

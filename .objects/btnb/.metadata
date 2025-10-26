@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Firefox New Tab",
+  "Type": "App",
+  "Id": "btnbzl_Rh066OFH3OF50gQ",
+  "Reference": "Ay1sAlkL6kK9-2GdL1KJ-w/btnbzl_Rh066OFH3OF50gQ",
+  "Created": "2025-10-26T12:06:11.211089Z",
+  "Updated": "2025-10-26T12:06:11.211089Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

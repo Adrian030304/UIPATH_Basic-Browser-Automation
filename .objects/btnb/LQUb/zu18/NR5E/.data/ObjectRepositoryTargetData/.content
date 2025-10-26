@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7HIIkuCU6Uy7D7iyUf1lTg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="" CVScreenId="ee41a1ed-a1c9-4c50-8832-746e283f0916" CvElementArea="353, 69, 1085, 39" CvType="InputBox" DesignTimeRectangle="410, 71, 1028, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;uia automationid='nav-bar' cls='browser-toolbar chromeclass-location' name='Navigation' /&gt;&lt;uia automationid='urlbar' cls='urlbar' /&gt;&lt;uia cls='urlbar-input-box' /&gt;&lt;uia automationid='urlbar-input' cls='urlbar-input textbox-input' name='Search with Google or enter address' /&gt;" Guid="d541e07e-503b-4687-9338-758cdc5ad0fb" ScopeSelectorArgument="&lt;wnd app='firefox.exe' cls='MozillaWindowClass' title='Mozilla Firefox' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="71d772bdd7b37c0bc66aaac7bff6ba26.png" xmlns="">0q5K3kkLkOki5k0iZbVqmyw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
